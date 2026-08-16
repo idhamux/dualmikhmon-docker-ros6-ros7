@@ -26,11 +26,9 @@ session_start();
       <h3><?= $_please_login ?></h3>
     </div>
     <div class="card-body">
-      <div class="text-center pd-5">
-        <img src="img/favicon.png" alt="MIKHMON Logo">
-      </div>
-      <div  class="text-center">
-      <span style="font-size: 25px; margin: 10px; color: #38bdf8; font-weight: bold; letter-spacing: 2px;">ROS 7</span>
+      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; margin-bottom: 10px; padding: 10px;">
+        <img src="img/favicon.png" alt="MIKHMON Logo" style="max-width: 100px; height: auto;">
+        <span style="font-size: 22px; color: #38bdf8; font-weight: bold; letter-spacing: 1px; margin-top: 15px; margin-left: 5px;">ROS 7</span>
       </div>
       <center>
       <form autocomplete="off" action="" method="post">
