@@ -27,10 +27,10 @@ session_start();
     </div>
     <div class="card-body">
       <div class="text-center pd-5">
-        <img src="img/favicon.png" alt="MIKHMON Logo" style="width: 120px; height: auto;">
+        <img src="img/favicon.png" alt="MIKHMON Logo">
       </div>
       <div  class="text-center">
-      <span style="font-size: 25px; margin: 10px;">MIKHMON</span>
+      <span style="font-size: 25px; margin: 10px; color: #38bdf8; font-weight: bold; letter-spacing: 2px;">ROS 7</span>
       </div>
       <center>
       <form autocomplete="off" action="" method="post">
@@ -48,11 +48,8 @@ session_start();
         <tr>
           <td class="align-middle text-center">
             <input style="width: 100%; margin-top:20px; height: 35px; font-weight: bold; font-size: 17px;" class="btn-login bg-primary pointer" type="submit" name="login" value="Login">
-          </td>
-        </tr>
-        <tr>
-          <td class="align-middle text-center">
-            <a href="/" style="display: block; width: 100%; margin-top:10px; height: 35px; line-height: 35px; font-weight: bold; font-size: 16px; text-decoration: none; color: white; background-color: #dc3545; border-radius: 3px;" class="pointer">Back to Gateway</a>
+            <br>
+            <a href="/" style="display: block; width: 100%; padding: 8px; border-radius: 4px; font-weight: bold; font-size: 15px; text-decoration: none; box-sizing: border-box; margin-top: 10px;" class="bg-danger text-white pointer"><i class="fa fa-arrow-left"></i> <?= ($langid == 'id' ? 'Kembali ke Gateway' : 'Back to Gateway') ?></a>
           </td>
         </tr>
         <tr>
