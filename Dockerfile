@@ -1,5 +1,8 @@
 FROM php:8.2-apache
 
+# Force IPv4 to fix QEMU network timeout
+RUN echo 'Acquire::ForceIPv4 "true";' > /etc/apt/apt.conf.d/99force-ipv4
+
 # Install dependency PHP yang dibutuhkan Mikhmon
 RUN apt-get update && apt-get install -y \
     unzip \

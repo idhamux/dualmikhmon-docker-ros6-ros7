@@ -98,7 +98,7 @@ if (!isset($_SESSION["mikhmon"])) {
 										<td style='text-align:center;'><i class='fa fa-minus-square text-danger pointer' onclick="if(confirm('Are you sure to delete profile (<?= $pname; ?>)?')){loadpage('./?remove-pprofile=<?= $pid; ?>&pname=<?= $pname ?>&session=<?= $session; ?>')}else{}" title='Remove <?= $pname; ?>'></i>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
 										<?php
 										echo "</td>";
-										echo "<td><a title='Open User Profile " . $pname . "' href='./?ppp=edit-profile=" . $pid . "&session=" . $session . "'><i class='fa fa-edit'></i> $pname</a></td>";
+										echo "<td><a title='Open User Profile " . $pname . "' href='./?ppp=edit-profile&id=" . $pid . "&session=" . $session . "'><i class='fa fa-edit'></i> $pname</a></td>";
 										//$profiledetalis = $ARRAY[$i];echo "<td>" . $profiledetalis['name'];echo "</td>";
 										echo "<td>" . $local_address;
 										echo "</td>";

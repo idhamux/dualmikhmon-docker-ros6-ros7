@@ -33,6 +33,14 @@ if (!isset($_SESSION["mikhmon"])) {
         $service = ($_POST['service']);
         $callerid = ($_POST['callerid']);
         $profile = ($_POST['profile']);
+        
+        // Tangkap inputan No HP dan Harga dari form
+        $nohp = ($_POST['nohp']);
+        $harga = ($_POST['harga']);
+        
+        // Format comment sesuai permintaan: lunas|nohp|0|harga|0|0
+        $comment = "lunas|" . $nohp . "|0|" . $harga . "|0|0";
+
         $interval = ($_POST['interval']);
         date_default_timezone_set('Asia/Jakarta');
         $hari = date('d/M/Y');
@@ -52,6 +60,7 @@ if (!isset($_SESSION["mikhmon"])) {
             "service" => "$service",
             "caller-id" => "$callerid",
             "profile" => "$profile",
+            "comment" => "$comment", // Mengirim hasil gabungan ke comment MikroTik
         ));
 
         $API->comm("/system/scheduler/add", array(
@@ -124,6 +133,16 @@ if (!isset($_SESSION["mikhmon"])) {
                                     ?>
                                 </select>
                             </td>
+                        </tr>
+                        <!-- Tambahan Input No. HP -->
+                        <tr>
+                            <td class="align-middle">No. HP</td>
+                            <td><input class="form-control" type="text" autocomplete="off" name="nohp" placeholder="example : 08123456789"></td>
+                        </tr>
+                        <!-- Tambahan Input Harga -->
+                        <tr>
+                            <td class="align-middle">Harga</td>
+                            <td><input class="form-control" type="text" autocomplete="off" name="harga" placeholder="example : 100000"></td>
                         </tr>
                         <hr />
                         <tr>

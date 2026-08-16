@@ -248,7 +248,7 @@ $(document).ready(function(){
 			<div class="input-group-1 col-box-2">
 			<select style="padding:5px;" class="group-item group-item-l" title="<?= $_days ?>" id="D">
         			<?php
-										$day = explode("-", $idhr)[2];
+										$day = explode("/", $idhr)[2];
 										if ($day != "") {
 											echo "<option value='" . $day . "'>" . $day . "</option>";
 										}
@@ -268,7 +268,7 @@ $(document).ready(function(){
 			<div class="input-group-2 col-box-4">
 			<select style="padding:5px;" class="group-item group-item-md" title="Month" id="M">
         			<?php
-										$idbls = array(1 => "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12");
+										$idbls = array(1 => "01","02","03","04","05","06","07","08","09","10","11","12");
 										$idblf = array(1 => "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December");
 										$month = explode("-", $idhr)[1];
 										$month1 = substr($idbl, 0, 2);
