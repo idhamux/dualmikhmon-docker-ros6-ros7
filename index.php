@@ -278,6 +278,10 @@
                 <div id="t-btn-ros7" class="btn">Hubungkan ke v7</div>
             </a>
         </div>
+        
+        <div style="margin-top: 3rem; color: var(--text-muted); font-size: 0.85rem; opacity: 0.8;">
+            <p id="t-credits">Terima kasih khusus kepada <strong>Laksamadi Guko</strong> (Pembuat Mikhmon)</p>
+        </div>
     </div>
 
     <script>
@@ -287,14 +291,16 @@
                 support: "Dukungan untuk MikroTik:",
                 btn6: "Hubungkan ke v6",
                 btn7: "Hubungkan ke v7",
-                langBtn: "ID"
+                langBtn: "ID",
+                credits: "Terima kasih khusus kepada <strong>Laksamadi Guko</strong> (Pembuat Mikhmon)"
             },
             en: {
                 subtitle: "Select your MikroTik RouterOS version to continue",
                 support: "Support for MikroTik:",
                 btn6: "Connect to v6",
                 btn7: "Connect to v7",
-                langBtn: "EN"
+                langBtn: "EN",
+                credits: "Special thanks to <strong>Laksamadi Guko</strong> (Creator of Mikhmon)"
             }
         };
 
@@ -337,6 +343,7 @@
             document.getElementById('t-ros7-sup').innerText = translations[lang].support;
             document.getElementById('t-btn-ros6').innerText = translations[lang].btn6;
             document.getElementById('t-btn-ros7').innerText = translations[lang].btn7;
+            document.getElementById('t-credits').innerHTML = translations[lang].credits;
             langToggleBtn.innerText = translations[lang].langBtn;
             document.documentElement.lang = lang;
         }
